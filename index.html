@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rooh-e-Sangeet | روحِ سنگیت — Sufi Music Archive</title>
+  <meta name="description" content="A curated archive of legendary Sufi musicians, their biographies, poetry (kalam), and musical heritage." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uu0qGPlyMQZEfyjvParXt3ia4nE7uyCHtOJDQVg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-urdu">روحِ سنگیت</span>
+        <span class="logo-divider">|</span>
+        <span class="logo-latin">Rooh-e-Sangeet</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#artists" class="nav-link">Artists</a></li>
+        <li><a href="#footer" class="nav-link">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">بسم اللہ الرحمٰن الرحیم</p>
+      <h1 class="hero-title">
+        <span class="hero-title-urdu">روحِ سنگیت</span>
+        <span class="hero-title-latin">Rooh-e-Sangeet</span>
+      </h1>
+      <p class="hero-subtitle">
+        A Living Archive of Sufi Music's Immortal Voices<br />
+        <em>From the dargahs of Punjab to the concert halls of the world.</em>
+      </p>
+      <div class="hero-search-wrapper">
+        <div class="hero-search">
+          <i class="fas fa-search search-icon" aria-hidden="true"></i>
+          <input
+            type="text"
+            id="heroSearch"
+            class="search-input"
+            placeholder="Search artists, genres, poetry…"
+            autocomplete="off"
+            aria-label="Search artists"
+          />
+          <button class="search-clear" id="searchClear" aria-label="Clear search" style="display:none;">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-number">8</span>
+          <span class="stat-label">Legendary Artists</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">100+</span>
+          <span class="stat-label">Years of Heritage</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-number">4+</span>
+          <span class="stat-label">Genres</span>
+        </div>
+      </div>
+      <div class="hero-cta-group">
+        <a href="#artists" class="btn-primary">
+          <i class="fas fa-music"></i> Explore Artists
+        </a>
+        <a href="#about" class="btn-ghost">
+          <i class="fas fa-book-open"></i> Our Mission
+        </a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cta" aria-label="Scroll down">
+      <span class="scroll-text">Scroll</span>
+      <i class="fas fa-chevron-down scroll-arrow"></i>
+    </a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Tradition</span>
+        <h2 class="section-title">Where Music Becomes Prayer</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-star-and-crescent"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-lead">
+            Sufi music is not entertainment — it is <em>ibaadat</em>, worship. For centuries, the mystics of
+            the Indian subcontinent used music as the most direct path to the Divine, believing that the soul,
+            when awakened by melody and verse, could dissolve into the ocean of love that is God.
+          </p>
+          <p>
+            From the courtly <strong>ghazal</strong> to the ecstatic <strong>qawwali</strong>, from the
+            heartbreaking <strong>thumri</strong> to the devotional <strong>kafi</strong>, these forms carry
+            within them the wisdom of poets like Bulleh Shah, Rumi, Mir Taqi Mir, and Faiz Ahmad Faiz —
+            refracted through the voices of masters whose lifetimes were dedicated to this sacred art.
+          </p>
+          <p>
+            Rooh-e-Sangeet (<span class="urdu-inline">روحِ سنگیت</span> — "The Soul of Music") is a digital
+            archive dedicated to preserving and celebrating these immortal voices, their biographies, their
+            timelines, their poetry, and their legacy for future generations.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <i class="fas fa-user-circle stat-icon"></i>
+            <span class="stat-number">8+</span>
+            <span class="stat-label">Legendary Artists</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-hourglass-half stat-icon"></i>
+            <span class="stat-number">100+</span>
+            <span class="stat-label">Years of Tradition</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-feather-alt stat-icon"></i>
+            <span class="stat-number">20+</span>
+            <span class="stat-label">Poets Honored</span>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-globe-asia stat-icon"></i>
+            <span class="stat-number">∞</span>
+            <span class="stat-label">Devotion</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-quote">
+        <blockquote>
+          <p>"Music is the shorthand of emotion — and in Sufi tradition, the shorthand of the soul."</p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARTISTS SECTION ===== -->
+  <section class="artists-section" id="artists">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Archive</span>
+        <h2 class="section-title">Masters of the Tradition</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-star-and-crescent"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar" id="filterBar" role="group" aria-label="Filter by genre">
+        <button class="filter-btn active" data-filter="all">
+          <i class="fas fa-layer-group"></i> All
+        </button>
+        <button class="filter-btn" data-filter="Qawwali">
+          <i class="fas fa-drum"></i> Qawwali
+        </button>
+        <button class="filter-btn" data-filter="Ghazal">
+          <i class="fas fa-feather-alt"></i> Ghazal
+        </button>
+        <button class="filter-btn" data-filter="Classical">
+          <i class="fas fa-music"></i> Classical
+        </button>
+        <button class="filter-btn" data-filter="Sufi">
+          <i class="fas fa-star-and-crescent"></i> Sufi
+        </button>
+        <button class="filter-btn" data-filter="Thumri">
+          <i class="fas fa-heart"></i> Thumri
+        </button>
+      </div>
+
+      <!-- Search Info -->
+      <div class="search-info" id="searchInfo" aria-live="polite" style="display:none;"></div>
+
+      <!-- Artists Grid -->
+      <div class="artists-grid" id="artistsGrid" role="list">
+        <!-- Cards injected by JS -->
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results" id="noResults" style="display:none;" aria-live="polite">
+        <i class="fas fa-search-minus no-results-icon"></i>
+        <p>No artists found matching your search.</p>
+        <button class="btn-ghost-sm" onclick="clearSearch()">Clear Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUOTE INTERLUDE ===== -->
+  <section class="quote-section">
+    <div class="container">
+      <div class="quote-content">
+        <div class="quote-ornament" aria-hidden="true">❖</div>
+        <blockquote class="featured-quote">
+          <p class="quote-urdu">اللہ ہو، اللہ ہو، اللہ ہو</p>
+          <p class="quote-trans">"God is. God is. God is."</p>
+          <cite>— The eternal refrain of Qawwali</cite>
+        </blockquote>
+        <div class="quote-ornament" aria-hidden="true">❖</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-urdu">روحِ سنگیت</span>
+            <span class="logo-latin">Rooh-e-Sangeet</span>
+          </div>
+          <p class="footer-tagline">A digital sanctuary for the timeless voices of Sufi music — preserving devotion, one legend at a time.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About the Archive</a></li>
+            <li><a href="#artists">All Artists</a></li>
+            <li><a href="#artists" onclick="setFilter('Qawwali')">Qawwali</a></li>
+            <li><a href="#artists" onclick="setFilter('Ghazal')">Ghazal</a></li>
+            <li><a href="#artists" onclick="setFilter('Classical')">Classical</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Traditions</h4>
+          <ul>
+            <li><a href="#">Patiala Gharana</a></li>
+            <li><a href="#">Sufi Poetry</a></li>
+            <li><a href="#">Dargah Music</a></li>
+            <li><a href="#">Kafi &amp; Kalam</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">Our Mission</a></li>
+            <li><a href="#">Contribute</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Rooh-e-Sangeet. Crafted with devotion. All biographical content is for archival and educational purposes.</p>
+        <p class="footer-credit">
+          <i class="fas fa-heart" style="color:#C41E3A;"></i> In memory of all the voices that showed us the way.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== ARTIST MODAL ===== -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalArtistName" style="display:none;">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+
+      <!-- Modal Hero -->
+      <div class="modal-hero" id="modalHero">
+        <div class="modal-artist-image" id="modalArtistImage"></div>
+        <div class="modal-hero-info">
+          <p class="modal-genre-tags" id="modalGenreTags"></p>
+          <h2 class="modal-artist-name" id="modalArtistName"></h2>
+          <p class="modal-artist-urdu" id="modalArtistUrdu"></p>
+          <p class="modal-artist-title" id="modalArtistTitle"></p>
+          <div class="modal-meta">
+            <span class="modal-years" id="modalYears">
+              <i class="fas fa-calendar-alt"></i> <span></span>
+            </span>
+            <span class="modal-birthplace" id="modalBirthplace">
+              <i class="fas fa-map-marker-alt"></i> <span></span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Tabs -->
+      <div class="modal-tabs" role="tablist">
+        <button class="modal-tab active" data-tab="biography" role="tab" aria-selected="true">
+          <i class="fas fa-book"></i> Biography
+        </button>
+        <button class="modal-tab" data-tab="timeline" role="tab" aria-selected="false">
+          <i class="fas fa-clock"></i> Timeline
+        </button>
+        <button class="modal-tab" data-tab="kalam" role="tab" aria-selected="false">
+          <i class="fas fa-feather"></i> Kalam
+        </button>
+        <button class="modal-tab" data-tab="media" role="tab" aria-selected="false">
+          <i class="fas fa-link"></i> Media
+        </button>
+      </div>
+
+      <!-- Modal Tab Content -->
+      <div class="modal-body">
+        <div class="tab-content active" id="tab-biography" role="tabpanel">
+          <div class="bio-content" id="biographyContent"></div>
+        </div>
+        <div class="tab-content" id="tab-timeline" role="tabpanel">
+          <div class="timeline" id="timelineContent"></div>
+        </div>
+        <div class="tab-content" id="tab-kalam" role="tabpanel">
+          <div class="kalam-content" id="kalamContent"></div>
+        </div>
+        <div class="tab-content" id="tab-media" role="tabpanel">
+          <div class="media-content" id="mediaContent"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
